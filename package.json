@@ -1,0 +1,13 @@
+{
+  "name": "tech-connects-global-conference-2026-landing",
+  "version": "1.0.0",
+  "description": "Single-page, responsive event landing page for TECH CONNECTS GLOBAL CONFERENCE 2026 in Dubai.",
+  "private": true,
+  "scripts": {
+    "start": "echo \"Static project. Open index.html in a browser.\""
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  }
+}
+
